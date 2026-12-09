@@ -1,0 +1,6 @@
+{
+  "name": "Plataforma Web de Agenda Clínica y Asistente IA",
+  "description": "Sistema integral de gestión de agenda clínica multi-recurso, expediente de pacientes, sincronización bidireccional y asistente IA con protección tarifaria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
